@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Django
+appweb/local_settings.py
+*.sqlite3
+/staticfiles/
+/media/
+
+# Divers
+.env
+.vscode/
+.idea/

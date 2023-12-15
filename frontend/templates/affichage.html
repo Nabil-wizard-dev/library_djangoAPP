@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>librairie</title>
+</head>
+<body>
+
+    <h1>Nabil's Library</h1>
+        <div class="card">
+            {% for livre in livres %}
+                <div>
+                    <div>{{ livre.titre }}</div>
+                    <div class="auteur">
+                        <span>Auteur : </span>
+                        <span>{{ livre.auteur }}</span>
+                    </div>
+                    <span class="description">{{ livre.description }}</span>
+                </div>
+                <div></div>
+            </br>
+            {% endfor %}
+        </div>
+</body>
+</html>
