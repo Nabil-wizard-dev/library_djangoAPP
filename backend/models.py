@@ -15,12 +15,12 @@ class Commentaires(models.Model):
     livre = models.ForeignKey(Livres,on_delete=models.CASCADE)
     
     def __str__(self):
-        return self.livre , self.nombreCommentaire
+        return f"{self.livre} : {self.nombreCommentaire} commentaire(s)"
     
 class Notes(models.Model):
     note = models.CharField(max_length=15)
     livre = models.ForeignKey(Livres,on_delete=models.CASCADE)
     
     def __str__(self):
-        return self.note ,self.livre
+        return f"{self.livre} : {self.note}"
     
